@@ -54,48 +54,48 @@ The broader global third-party benefits administration (TPA) and employee benefi
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Workflow automation engine for connecting HRIS employee elections, monthly IRS statutory limit checks, payroll CSV exports, and Slack/email reminders.
 
-- **[Odoo HR & Expenses](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo HR & Expenses](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP and HR platform enabling automated employee transit/parking stipend rules, expense receipt approvals, and payroll integration.
 
-- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Self-hosted document management system using Tesseract OCR and ML auto-tagging to archive and substantiate employee parking and transit receipts for tax audits.
 
-- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Self-hosted personal and small-team financial manager with automated rule engines for categorizing recurring transit, metro, and parking expenses.
 
-- **[Lago](https://github.com/getlago/lago)** [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+- **[Lago](https://github.com/getlago/lago)** [![GitHub_Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
   Open-source metering and recurring billing engine adaptable for managing monthly employer commuter stipend allocations, usage caps, and wallet top-ups.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, open-source online accounting software supporting employee expense reimbursements, recurring vendor bills, and payroll journal entries.
 
-- **[ERPNext (Frappe HR)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[ERPNext (Frappe HR)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Full-featured open-source HR and payroll suite supporting recurring pre-tax/post-tax salary components, employee benefit claims, and automated monthly payroll deductions.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Open-source subscription and recurring payment platform suitable for administering recurring monthly transit pass allocations and employee co-pay splits.
 
-- **[OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner)** [![GitHub stars](https://img.shields.io/github/stars/opentripplanner/OpenTripPlanner?style=social&color=white)](https://github.com/opentripplanner/OpenTripPlanner/stargazers)  
+- **[OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner)** [![GitHub_Stars](https://img.shields.io/github/stars/opentripplanner/OpenTripPlanner?style=social&color=white)](https://github.com/opentripplanner/OpenTripPlanner/stargazers)  
   Open-source multi-modal trip planning engine combining GTFS public transit schedules and OpenStreetMap data to calculate employee commute eligibility and transit routes.
 
-- **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Modern open-source HR management system built with Django featuring employee allowance management, payroll deduction structures, and reimbursement workflows.
 
-- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   Open-source programmable financial ledger engineered for tracking multi-wallet employee stipends, monthly commuter rollovers, and pre-tax vs. post-tax balances.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Widely deployed open-source HR management platform supporting employee benefit tracking, custom expense workflows, and compliance reporting.
 
-- **[Docassemble](https://github.com/jhpyle/docassemble)** [![GitHub stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
+- **[Docassemble](https://github.com/jhpyle/docassemble)** [![GitHub_Stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
   Open-source guided interview and document assembly system for generating compliant commuter benefit election forms and written plan documents.
 
-- **[MobilityData GTFS Validator](https://github.com/MobilityData/gtfs-validator)** [![GitHub stars](https://img.shields.io/github/stars/MobilityData/gtfs-validator?style=social&color=white)](https://github.com/MobilityData/gtfs-validator/stargazers)  
+- **[MobilityData GTFS Validator](https://github.com/MobilityData/gtfs-validator)** [![GitHub_Stars](https://img.shields.io/github/stars/MobilityData/gtfs-validator?style=social&color=white)](https://github.com/MobilityData/gtfs-validator/stargazers)  
   Open-source transit data specifications and validation tools for verifying eligible public mass-transit agencies and commuter rail operators.
 
 **Frameworks for building custom systems**: Combine **Frappe HR / Odoo** (payroll deductions), **Formance Ledger** (monthly pre-tax wallet balances & rollovers), **Paperless-ngx** (parking receipt substantiation), and **n8n** (automated monthly IRS cap checks) for an auditable commuter benefits stack.
