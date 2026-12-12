@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300" role="img" aria-label="Awesome Commuter Benefits Administration Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f3460"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid Pattern -->
+  <g stroke="#334155" stroke-width="1" opacity="0.25">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Dynamic Animated Transit / Commuter Route Lines (Background Layer) -->
+  <g fill="none" stroke-width="2.5" opacity="0.45">
+    <path d="M -50 230 Q 250 180 550 230 T 1250 210" stroke="#38bdf8" stroke-dasharray="12 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M -50 260 Q 350 210 650 250 T 1250 245" stroke="#34d399" stroke-dasharray="10 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Pulsing Transit Nodes (Background Layer) -->
+  <g filter="url(#glow)" opacity="0.7">
+    <circle cx="140" cy="215" r="5" fill="#38bdf8">
+      <animate attributeName="r" values="4;7;4" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="550" cy="230" r="5" fill="#818cf8">
+      <animate attributeName="r" values="4;7;4" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="960" cy="220" r="5" fill="#34d399">
+      <animate attributeName="r" values="4;7;4" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Top Accent Bar -->
+  <rect x="60" y="42" width="120" height="5" rx="2.5" fill="url(#accentGrad)"/>
+
+  <!-- Foreground Title & Subtitle (Guaranteed unobstructed) -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="60" y="105" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Commuter Benefits Administration
+    </text>
+    <text x="60" y="148" font-size="19" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Tools for Pre-Tax Transit, Parking &amp; IRC §132(f)
+    </text>
+  </g>
+
+  <!-- Feature Pills (Foreground Bottom-Left) -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="60" y="175" width="145" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="132" y="195" fill="#38bdf8" text-anchor="middle">🚇 Pre-Tax Transit</text>
+
+    <rect x="220" y="175" width="155" height="30" rx="15" fill="#1e293b" stroke="#818cf8" stroke-width="1.2"/>
+    <text x="297" y="195" fill="#818cf8" text-anchor="middle">🅿️ Qualified Parking</text>
+
+    <rect x="390" y="175" width="165" height="30" rx="15" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+    <text x="472" y="195" fill="#34d399" text-anchor="middle">💳 Benefit Cards</text>
+
+    <rect x="570" y="175" width="175" height="30" rx="15" fill="#1e293b" stroke="#f472b6" stroke-width="1.2"/>
+    <text x="657" y="195" fill="#f472b6" text-anchor="middle">⚖️ IRC §132(f) Ready</text>
+  </g>
+</svg>
