@@ -42,59 +42,17 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[HealthEquity & WageWorks](https://healthequity.com)**  
-
-  Leading enterprise consumer-directed benefits administrator offering nationwide pre-tax transit passes, vanpool, and commuter parking accounts via dedicated smart cards.
-
-
-
-- **[Edenred Benefits (Commuter Benefit Solutions)](https://edenredbenefits.com)**  
-
-  Global employee benefits and commuter voucher specialist providing pre-tax transit cards, direct-to-agency fare loading, and municipal ordinance compliance.
-
-
-
-- **[Gusto Commuter Benefits](https://gusto.com)**  
-
-  Automated pre-tax transit and parking benefit administration built directly into Gusto Payroll, handling monthly election deductions and debit card funding.
-
-
-
-- **[Benefit Resource (BRI)](https://benefitresource.com)**  
-
-  Specialized pre-tax benefits third-party administrator (TPA) offering Beniversal commuter cards, transit pass fulfillment, and automated payroll sync.
-
-
-
-- **[Benepass](https://getbenepass.com)**  
-
-  Modern card-first benefits platform combining pre-tax commuter accounts with flexible employer-funded mobility, wellness, and remote-work stipends.
-
-
-
-- **[Forma](https://joinforma.com)**  
-
-  Customizable employee lifestyle and pre-tax benefits platform supporting commuter stipends, automated receipt substantiation, and global wallet allowances.
-
-
-
-- **[Navia Benefit Solutions](https://naviabenefits.com)**  
-
-  Full-service employee benefits administrator delivering pre-tax transit and parking plans with mobile receipt submission and recurring transit pass orders.
-
-
-
-- **[TASC (Total Administrative Services Corporation)](https://tasconline.com)**  
-
-  Cloud-based benefits administration platform featuring Universal Benefit Account transit/parking wallets, compliance guarantees, and automated payroll deductions.
-
-
-
-- **[Flores & Associates](https://flores247.com)**  
-
-  Third-party administrator providing automated IRC Section 132(f) commuter benefit administration, debit card substantiation, and employer compliance tracking.
+| Platform | Description | Company Size (Revenue / Valuation) | Starting Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Gusto Commuter Benefits](https://gusto.com)** | Automated pre-tax transit and parking benefit administration built directly into Gusto Payroll, handling monthly election deductions and debit card funding. | ~$9.3B valuation; >$1B ARR | $4/participant/month ($20/mo min + $200/yr service fee; requires Gusto Payroll) | No free tier or free trial for commuter benefits (paid add-on only; demo/quote available) |
+| **[HealthEquity & WageWorks](https://healthequity.com)** | Leading enterprise consumer-directed benefits administrator offering nationwide pre-tax transit passes, vanpool, and commuter parking accounts via dedicated smart cards. | ~$8.1B–$8.3B market cap; $1.31B annual revenue | Custom PEPM quote (not publicly listed; enterprise TPA rates) | No free tier or self-serve free trial; live demo & custom proposal upon request |
+| **[Edenred Benefits (Commuter Benefit Solutions)](https://edenredbenefits.com)** | Global employee benefits and commuter voucher specialist providing pre-tax transit cards, direct-to-agency fare loading, and municipal ordinance compliance. | ~$6.2B–$6.4B market cap; €2.96B (~$3.47B USD) annual revenue | Custom PEPM quote (not publicly listed; often offset by employer FICA tax savings) | No free tier or self-serve free trial; custom consultation & demo available |
+| **[TASC (Total Administrative Services Corporation)](https://tasconline.com)** | Cloud-based benefits administration platform featuring Universal Benefit Account transit/parking wallets, compliance guarantees, and automated payroll deductions. | ~$130M–$330M estimated annual revenue (private) | Custom PEPM quote (not publicly listed; bundled Universal Benefit Account) | No free tier or self-serve free trial; custom quote & demo upon request |
+| **[Benepass](https://getbenepass.com)** | Modern card-first benefits platform combining pre-tax commuter accounts with flexible employer-funded mobility, wellness, and remote-work stipends. | ~$100M–$250M estimated valuation ($75M total funding) | Starts at ~$4–$12 PEPM (plus benefit funding pool) | No free tier or self-serve free trial; custom demo & pilot discussions available |
+| **[Navia Benefit Solutions](https://naviabenefits.com)** | Full-service employee benefits administrator delivering pre-tax transit and parking plans with mobile receipt submission and recurring transit pass orders. | ~$65.4M estimated annual revenue | Starts at $2.50–$5.50 PEPM (100+ participants) or $5.00 PEPM + $600/yr ($50/mo min) | No free tier or self-serve free trial; custom proposal & demo upon request |
+| **[Benefit Resource (BRI)](https://benefitresource.com)** | Specialized pre-tax benefits third-party administrator (TPA) offering Beniversal commuter cards, transit pass fulfillment, and automated payroll sync. | ~$42.6M estimated annual revenue (acquired by Millennium Trust) | Custom PPPM/PEPM quote (not publicly listed; often offset by FICA savings) | No free tier or self-serve free trial; custom cost-benefit proposal upon request |
+| **[Flores & Associates](https://flores247.com)** | Third-party administrator providing automated IRC Section 132(f) commuter benefit administration, debit card substantiation, and employer compliance tracking. | ~$25M–$53M estimated annual revenue (private) | Custom PEPM quote (not publicly listed; bundled TPA administration) | No free tier or self-serve free trial; custom quote & demo upon request |
+| **[Forma](https://joinforma.com)** | Customizable employee lifestyle and pre-tax benefits platform supporting commuter stipends, automated receipt substantiation, and global wallet allowances. | ~$15M estimated annual revenue ($57.6M total funding) | Starts at ~$6–$12 PEPM (+ $1–$4/module; $2,000–$5,000+ onboarding) | No free tier or self-serve free trial; custom demo & sandbox walkthrough available |
 
 
 
